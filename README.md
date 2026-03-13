@@ -131,3 +131,23 @@ git push -u origin main
 ## Example Artifact (Output)
 
 ![Word Cloud Example](docs/images/word_cloud_example.png)
+
+## Technical Modification
+
+For this project, I created my own version of the script named:
+
+`web_words_sabri.py`
+
+I modified the word filtering logic to keep only words longer than 5 characters instead of 3.
+
+This change reduces noise from short words and improves the clarity of the word frequency analysis.
+
+After running the modified script, the results focused more on meaningful Natural Language Processing terms such as:
+
+- language
+- natural
+- processing
+- semantic
+- linguistics
+
+The updated results are visible in the bar chart and the generated word cloud.

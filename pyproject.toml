@@ -25,12 +25,12 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# WHY: Optional dependency groups keep the core install clean and focused.
 dev = [
-    # REQ.DEV.DEPS: External packages used for linting, testing, type checking, etc.
     "pre-commit",
     "ruff",
     "validate-pyproject",
+    "pytest",
+    "pytest-cov",
 ]
 
 docs = [

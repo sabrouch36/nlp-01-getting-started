@@ -30,3 +30,27 @@
 2026-03-11 10:04:42 | INFO | CI | Pipeline executed successfully!
 2026-03-11 10:04:42 | INFO | CI | ========================
 2026-03-11 10:04:42 | INFO | CI | END main()
+2026-03-13 18:13:46 | INFO | CI | === RUN START ===
+2026-03-13 18:13:46 | INFO | CI | project=NLP
+2026-03-13 18:13:46 | INFO | CI | repo_dir=nlp-01-getting-started
+2026-03-13 18:13:46 | INFO | CI | python=3.14.0
+2026-03-13 18:13:46 | INFO | CI | os=Windows 11
+2026-03-13 18:13:46 | INFO | CI | shell=powershell
+2026-03-13 18:13:46 | INFO | CI | cwd=.
+2026-03-13 18:13:46 | INFO | CI | github_actions=False
+2026-03-13 18:13:46 | INFO | CI | START script.....
+2026-03-13 18:13:46 | INFO | CI | ROOT_PATH = .
+2026-03-13 18:13:46 | INFO | CI | NOTEBOOKS_PATH = notebooks
+2026-03-13 18:13:46 | INFO | CI | SCRIPTS_PATH = scripts
+2026-03-13 18:17:51 | INFO | CI | === RUN START ===
+2026-03-13 18:17:51 | INFO | CI | project=NLP
+2026-03-13 18:17:51 | INFO | CI | repo_dir=nlp-01-getting-started
+2026-03-13 18:17:51 | INFO | CI | python=3.14.0
+2026-03-13 18:17:51 | INFO | CI | os=Windows 11
+2026-03-13 18:17:51 | INFO | CI | shell=powershell
+2026-03-13 18:17:51 | INFO | CI | cwd=.
+2026-03-13 18:17:51 | INFO | CI | github_actions=False
+2026-03-13 18:17:51 | INFO | CI | START script.....
+2026-03-13 18:17:51 | INFO | CI | ROOT_PATH = .
+2026-03-13 18:17:51 | INFO | CI | NOTEBOOKS_PATH = notebooks
+2026-03-13 18:17:51 | INFO | CI | SCRIPTS_PATH = scripts
